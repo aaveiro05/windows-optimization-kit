@@ -1,0 +1,5 @@
+# Los .cmd y .ps1 se guardan tal cual: finales de linea de Windows y la marca
+# UTF-8 que PowerShell 5.1 necesita para mostrar bien los acentos.
+*.cmd -text
+*.ps1 -text
+*.md text eol=lf
